@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-07T09:50:25+00:00",
+  "generated_at": "2026-12-08T11:52:13+00:00",
   "status": "unverified_candidates",
   "note": "公式RSSの見出し・リンク・配信元抜粋を自動取得した未検証候補です。抜粋はAIによる検証済み要約ではありません。",
   "items": [
+    {
+      "publisher": "GitHub Blog",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "excerpt": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+      "published_at": "2026-12-07T16:54:29+00:00"
+    },
     {
       "publisher": "GitHub Blog",
       "title": "How do you build securely when AI is writing more of the code?",
