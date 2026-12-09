@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:52:13+00:00",
+  "generated_at": "2026-12-09T12:47:25+00:00",
   "status": "unverified_candidates",
   "note": "公式RSSの見出し・リンク・配信元抜粋を自動取得した未検証候補です。抜粋はAIによる検証済み要約ではありません。",
   "items": [
@@ -39,13 +39,6 @@
       "published_at": "2026-11-17T18:29:29+00:00"
     },
     {
-      "publisher": "GitHub Blog",
-      "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-      "excerpt": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog .",
-      "published_at": "2026-11-17T18:20:40+00:00"
-    },
-    {
       "publisher": "Cloudflare Blog",
       "title": "Introducing Search for Agents",
       "url": "https://blog.cloudflare.com/search-for-agents/",
@@ -72,13 +65,6 @@
       "url": "https://blog.cloudflare.com/trusted-agent-delegation/",
       "excerpt": "AI agents act for millions, but servers see intermediaries that strip user visibility. This post defines the problem space and introduces a collaborative approach to safely identifying, allowing, and managing this automated traffic.",
       "published_at": "2026-11-05T17:03:04+00:00"
-    },
-    {
-      "publisher": "Cloudflare Blog",
-      "title": "See the agents, set the terms: New visibility and control for personal agents",
-      "url": "https://blog.cloudflare.com/personal-agents-visibility-control/",
-      "excerpt": "Personal AI agents have changed how users interact with the web, blurring the lines between automated and human traffic. Learn how Cloudflare gives site owners visibility and control to manage personal agent access.",
-      "published_at": "2026-11-04T14:00:00+00:00"
     }
   ]
 }
