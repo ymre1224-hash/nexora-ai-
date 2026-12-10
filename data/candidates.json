@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:47:25+00:00",
+  "generated_at": "2026-12-10T15:24:13+00:00",
   "status": "unverified_candidates",
   "note": "公式RSSの見出し・リンク・配信元抜粋を自動取得した未検証候補です。抜粋はAIによる検証済み要約ではありません。",
   "items": [
@@ -32,13 +32,6 @@
       "published_at": "2026-11-25T16:00:00+00:00"
     },
     {
-      "publisher": "GitHub Blog",
-      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-      "excerpt": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes. appeared first on The GitHub Blog .",
-      "published_at": "2026-11-17T18:29:29+00:00"
-    },
-    {
       "publisher": "Cloudflare Blog",
       "title": "Introducing Search for Agents",
       "url": "https://blog.cloudflare.com/search-for-agents/",
@@ -51,20 +44,6 @@
       "url": "https://blog.cloudflare.com/open-clairic/",
       "excerpt": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.",
       "published_at": "2026-11-18T22:00:00+00:00"
-    },
-    {
-      "publisher": "Cloudflare Blog",
-      "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
-      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
-      "excerpt": "AI-orchestrated penetration testing platforms like ARTEX have become increasingly powerful tools enabling effective attacks on exposed infrastructure. Here we share Cloudflare’s observations and recommended countermeasures.",
-      "published_at": "2026-11-13T19:26:07+00:00"
-    },
-    {
-      "publisher": "Cloudflare Blog",
-      "title": "Agents aren’t humans (but they kinda are)",
-      "url": "https://blog.cloudflare.com/trusted-agent-delegation/",
-      "excerpt": "AI agents act for millions, but servers see intermediaries that strip user visibility. This post defines the problem space and introduces a collaborative approach to safely identifying, allowing, and managing this automated traffic.",
-      "published_at": "2026-11-05T17:03:04+00:00"
     }
   ]
 }
