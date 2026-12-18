@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:18:43+00:00",
+  "generated_at": "2026-12-18T06:35:56+00:00",
   "status": "unverified_candidates",
   "note": "公式RSSの見出し・リンク・配信元抜粋を自動取得した未検証候補です。抜粋はAIによる検証済み要約ではありません。",
   "items": [
@@ -23,13 +23,6 @@
       "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
       "excerpt": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
       "published_at": "2026-12-02T18:30:34+00:00"
-    },
-    {
-      "publisher": "GitHub Blog",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "excerpt": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-      "published_at": "2026-11-30T17:30:00+00:00"
     },
     {
       "publisher": "Cloudflare Blog",
