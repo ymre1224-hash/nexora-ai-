@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-22T07:33:50+00:00",
+  "generated_at": "2026-12-23T07:15:54+00:00",
   "status": "unverified_candidates",
   "note": "公式RSSの見出し・リンク・配信元抜粋を自動取得した未検証候補です。抜粋はAIによる検証済み要約ではありません。",
   "items": [
+    {
+      "publisher": "GitHub Blog",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "excerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "published_at": "2026-12-22T16:00:00+00:00"
+    },
     {
       "publisher": "GitHub Blog",
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
@@ -12,10 +19,10 @@
     },
     {
       "publisher": "Cloudflare Blog",
-      "title": "Introducing Search for Agents",
-      "url": "https://blog.cloudflare.com/search-for-agents/",
-      "excerpt": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
-      "published_at": "2026-11-25T14:00:00+00:00"
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "published_at": "2026-12-22T17:10:18+00:00"
     }
   ]
 }
