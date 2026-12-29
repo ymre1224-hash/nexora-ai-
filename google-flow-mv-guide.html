@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T529QXPJ"></script><script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1220">
+<title>Google Flowで静止画1枚を動かす方法｜スマホ向けAI音楽MVの作り方 | NEXORA AI</title>
+<meta name="description" content="AndroidのGoogle Flowで手持ちの静止画を短い動画にし、完成済みのAI音楽MVに差し込む手順。クレジット節約、人物の崩れ対策、歌詞字幕と音源の維持を解説。">
+<link rel="canonical" href="https://ymre1224-hash.github.io/nexora-ai-/google-flow-mv-guide.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="ja_JP"><meta property="og:title" content="Google Flowで静止画1枚を動かす方法｜スマホ向けAI音楽MVの作り方 | NEXORA AI"><meta property="og:description" content="AndroidのGoogle Flowで手持ちの静止画を短い動画にし、完成済みのAI音楽MVに差し込む手順。クレジット節約、人物の崩れ対策、歌詞字幕と音源の維持を解説。"><meta property="og:url" content="https://ymre1224-hash.github.io/nexora-ai-/google-flow-mv-guide.html">
+<style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#f4f7fb;font:16px/1.85 system-ui,sans-serif}header,main,footer{max-width:850px;margin:auto;padding:20px}header{border-bottom:1px solid #33465f}a{color:#8bdcff}h1{font-size:clamp(27px,6vw,39px);line-height:1.35}h2{font-size:23px;margin-top:36px}h3{font-size:19px;margin-top:25px}.card{background:#172237;border:1px solid #34465f;border-radius:16px;padding:20px;margin:22px 0}.muted,small{color:#b9c9d9}li{margin:10px 0}code{background:#21334d;padding:3px 6px;border-radius:5px;overflow-wrap:anywhere}footer{border-top:1px solid #33465f;font-size:13px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#1e3048;border-radius:10px;padding:14px;font:inherit}.compare-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:510px;font-size:14px}th,td{border:1px solid #405570;text-align:left;padding:10px}th{background:#21334d}a{overflow-wrap:anywhere}</style></head>
+<body><header><a href="./">NEXORA AI（ネクソラAI）</a><nav aria-label="サイト案内" style="display:flex;flex-wrap:wrap;gap:12px;margin:14px 0"><a href="./">トップ</a><a href="./about.html">運営情報</a><a href="./privacy.html">プライバシー</a><a href="./contact.html">お問い合わせ</a></nav></header><main>
+<p class="muted">スマホ向けAI動画制作ガイド｜2026年12月29日 公開｜2026年12月28日 公式情報確認</p>
+<h1>Google Flowで静止画1枚を動かす方法｜スマホ向けAI音楽MVの作り方</h1>
+<p>曲に合わせて静止画を並べたミュージックビデオ（MV）を、少しだけ動く映像に変えたい。そんなときは全カットを動画にするのではなく、サビなど見せ場の1枚だけを短い動画にする方法がおすすめです。音源や歌詞字幕を作り直さず、少ない生成回数で試せます。</p>
+<div class="card"><strong>今回の目標</strong><p>手持ちの画像1枚をGoogle Flowで動かし、今あるMVの1カットと入れ替えます。曲がまだない場合は<a href="./suno-mobile-guide.html">Sunoの初心者ガイド</a>を先に確認しましょう。</p></div>
+<h2>1. Androidで使えるGoogle Flowを確認</h2>
+<p><a href="https://labs.google/flow/">Google Flow</a>は、画像や文章から短い映像を作れるAI動画制作ツールです。公式の<a href="https://support.google.com/flow/answer/16353333?co=GENIE.Platform%3DAndroid&hl=ja">Android向け案内</a>には専用アプリの利用条件が掲載されています。18歳以上、対応地域、Android 12以上、RAM 2GB以上が条件です。日本は<a href="https://support.google.com/flow/answer/16353544?hl=ja">対応地域</a>に含まれています。</p>
+<p>無料で試せる範囲もありますが、使える機能やクレジット、出力の設定はモデル・契約によって変わります。パソコン向けの編集機能がすべてAndroidでも使えるとは限りません。</p>
+<h2>2. 動かす画像を1枚だけ選ぶ</h2>
+<ul><li>すでに使っている絵や写真から、髪、雨、雪、光など動きがあると魅力が増すカットを選ぶ。</li><li>横長MVなら16:9、ショート用なら9:16。完成動画の比率に合わせる。</li><li>自作、または動画化・公開に必要な許諾を得た素材だけを使う。既存の歌詞字幕は画像に焼き込まず、編集アプリに別のレイヤーとして残す。</li></ul>
+<p>まずは人物の顔やポーズを大きく変える場面よりも、風景や一部分だけが動く場面で試すと、元の画像を保てたか判断しやすくなります。</p>
+<h2>3. Flowで画像を動画にする</h2>
+<ol><li>Android版Flowでプロジェクトを開く。端末の写真を動かす場合は、写真をアニメーション化する機能（Animate photo）を使うか、プロジェクトに画像を読み込む。</li><li>画像を選び、Animate（アニメーション化）の機能を開く。実際に表示されるメニュー名は言語設定やバージョンで変わることがあります。</li><li>下の例を参考に、動かす部分と固定する部分を指定する。</li><li>画面の向き、モデル、出力本数、表示される秒数や解像度を確認。試作は1本に絞り、生成前に消費クレジットを確認する。</li><li>生成後、冒頭と最後を含めて全体を再生し、採用する映像だけを保存する。</li></ol>
+<p>操作は<a href="https://support.google.com/flow/answer/16353334?co=GENIE.Platform%3DAndroid&hl=ja">Android版の動画作成ガイド</a>を参照してください。モデルにより対応する生成方法が異なります。</p>
+<h3>コピーできるプロンプト例：静かな夜の風景</h3>
+<div class="card"><pre>Keep the original composition, illustration style, colors and lighting. Only the lanterns sway gently and thin fog drifts slowly along the ground. Keep the camera locked. No camera shake, no new objects, no new people, no text. Preserve the original image's details.</pre><p>元の構図・画風・配色・照明を維持し、提灯のゆれと足元の霧だけを動かすイメージです。日本語で指定することもできますが、Googleは英語のプロンプトを推奨しています。</p></div>
+<h2>4. クレジットの消費を抑える</h2>
+<p>生成前に<a href="https://support.google.com/flow/answer/16352836?hl=ja">モデルと対応機能の公式案内</a>を確認し、画面に表示される設定と消費量を見て比較します。料金や消費クレジットは更新されるため、古い数字だけで判断しないようにしましょう。</p>
+<ul><li>一度にたくさん生成せず、まず1本で動きと画質を比較する。</li><li>試作と本番で画質設定を分ける場合も、再生成による消費を計算する。</li><li>画像がすでに良いカットは静止画のままにしておく。</li></ul>
+<div class="card"><strong>日本での試作例（2026年12月28日確認）</strong><p>Googleの<a href="https://support.google.com/flow/answer/16526234?co=GENIE.Platform%3DAndroid&hl=ja">Android版クレジット案内</a>では、契約の有無にかかわらず1日50クレジットが付与され、未使用分は翌日へ繰り越されません。Google AI Proの場合は月1,000クレジットが追加されます。単品の追加クレジット購入は日本が対象外です。</p><p>元の画像を使う設定でVeo 3.1 Liteが選べる場合、720pの4・6・8秒はUltra以外の場合、公式表で1回10クレジット。まずは1本を選び、消費量と対応機能は生成直前の画面を優先します。無料枠に残りがあっても混雑時に動画生成ができない場合があります。</p></div>
+<h2>5. 今あるMVに動画を差し込む</h2>
+<ol><li>編集アプリで既存MVのプロジェクトを複製し、元の編集を残す。</li><li>映像トラック上で対象の静止画を生成動画に差し替え、元のカットの長さに合わせる。短ければ無理に引き延ばさず近い別カットに使う。</li><li>生成クリップに音が含まれる場合は消音する。完成済みの曲と歌詞字幕は元のトラックのまま位置を変えない。</li><li>切り替わり、顔や髪の変形、不自然な文字、字幕の読みやすさ、曲の最後までの同期を確認する。</li><li>完成ファイルをスマホに保存し、端末のプレーヤーで中盤と最後まで再生する。プレビューで止まる場合、その原因をファイルの破損と決めつけず、保存したファイルでも試す。共有用に必要ならH.264映像・AAC音声のMP4で720pの軽量版を追加し、元の高画質版は残す。</li></ol>
+<div class="card"><strong>よくある失敗</strong><ul><li>カメラが勝手に動く：カメラ固定を明記し、動かす対象を減らしてみる。</li><li>顔が変わる：顔・頭・体は固定するよう指示し、背景だけを動かす構成にする。</li><li>字幕や音源がずれる：映像トラックだけを編集し、タイミングと長さを確認する。</li><li>ループが跳ねる：頭と末尾を見比べる。自然につながらない場合は、1カットとして使う。</li></ul></div>
+<h2>次に読む</h2><div class="card"><p><a href="./suno-mobile-guide.html">スマホだけでSunoを使ってAI音楽を作る方法</a></p><p><a href="./suno-spotify-distribution-guide.html">AI音楽をSpotifyに配信する方法</a></p><p><a href="./android-ai-video-guide.html">AndroidだけでAIショート動画を作る方法</a></p></div>
+<p class="muted">編集方針：2026年12月28日にGoogle Flowの公式公開情報を確認しました。この記事のためのAndroid実機テスト、生成、課金、公開テストは行っていません。設定・生成結果は契約、モデル、端末、機能の提供状況で異なります。素材と音源の利用条件、公開先のAI利用申告なども確認してください。掲載リンクに新規アフィリエイト広告はありません。</p>
+</main><footer>© NEXORA AI ｜ <a href="./">トップページに戻る</a> ｜ <a href="./privacy.html">プライバシー</a> ｜ <a href="./contact.html">お問い合わせ</a></footer></body></html>
